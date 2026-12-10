@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقر تيك توك — @a.m_4.4</title>
+<style>
+:root{
+  --bg:#0a0e13; --card:#121a23; --card2:#0f151d; --line:#1e2a36;
+  --txt:#e9eef4; --dim:#8fa3b5; --gold:#e6c268; --up:#4ec98a; --down:#e3705f;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--txt)}
+body{
+  font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Geeza Pro",system-ui,sans-serif;
+  line-height:1.7; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1000px;margin:0 auto;padding:22px 16px 60px}
+header.top{
+  display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;
+  padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:22px;
+}
+.brand h1{font-size:23px;margin:0;letter-spacing:.2px}
+.brand .handle{color:var(--gold);font-size:15px;direction:ltr;display:inline-block;margin-top:2px}
+.stamp{font-size:12.5px;color:var(--dim);text-align:left}
+.stamp b{color:var(--txt);font-weight:600}
+h2{font-size:16px;margin:34px 0 12px;color:var(--dim);font-weight:600;letter-spacing:.3px}
+h2 span{color:var(--txt)}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(148px,1fr))}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.kpi .lbl{font-size:12.5px;color:var(--dim);margin-bottom:4px}
+.kpi .val{font-size:24px;font-weight:700;line-height:1.25}
+.kpi .delta{font-size:12px;margin-top:3px;color:var(--dim)}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--dim)}
+.note{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+.bars{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 10px}
+.bar{margin-bottom:11px}
+.bar .row{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px}
+.bar .track{height:8px;background:#1b2632;border-radius:6px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,#8a6d2a,var(--gold));border-radius:6px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:11px}
+.post.best{border-color:#3c4a2e;box-shadow:inset 0 0 0 1px rgba(230,194,104,.18)}
+.post .ph{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between}
+.post .ttl{font-size:15.5px;font-weight:600}
+.post .ttl em{font-style:normal;color:var(--gold)}
+.post .meta{font-size:12px;color:var(--dim)}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px;margin-top:11px}
+.chip{background:var(--card2);border:1px solid #182230;border-radius:10px;padding:7px 9px}
+.chip .k{font-size:11px;color:var(--dim)}
+.chip .v{font-size:15px;font-weight:600}
+.chip .v small{font-size:11px;color:var(--dim);font-weight:400}
+.watchbar{margin-top:11px}
+.watchbar .t{height:6px;background:#1b2632;border-radius:5px;overflow:hidden}
+.watchbar .f{height:100%;background:linear-gradient(90deg,#2f6b52,var(--up));border-radius:5px}
+.watchbar .cap{font-size:11.5px;color:var(--dim);margin-top:4px}
+.log{list-style:none;padding:0;margin:0}
+.log li{background:var(--card);border:1px solid var(--line);border-right:3px solid var(--gold);border-radius:12px;padding:11px 14px;margin-bottom:9px;font-size:14px}
+.log li b{color:var(--gold);font-weight:600;font-size:12.5px;display:block;margin-bottom:2px}
+.read{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px}
+.read ul{margin:10px 0 14px;padding-right:20px}
+.read li{font-size:14px;margin-bottom:9px}
+.best3{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.medal{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px}
+.medal .k{font-size:12px;color:var(--dim)}
+.medal .n{font-size:17px;font-weight:700;margin:2px 0 2px}
+.medal .s{font-size:12.5px;color:var(--dim)}
+.sched{background:var(--card2);border:1px dashed #2a3a4a;border-radius:14px;padding:13px 16px;font-size:13.5px;color:var(--dim)}
+.sched b{color:var(--txt)}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim)}
+a{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="brand">
+    <h1>مقر تيك توك</h1>
+    <span class="handle">@a.m_4.4</span>
+  </div>
+  <div class="stamp">
+    آخر تحديث: <b>الخميس ١٠ ديسمبر ٢٠٢٦ — ١١:٥٠ صباحاً</b><br>
+    كل الأرقام من TikTok Studio مباشرة
+  </div>
+</header>
+
+<div class="grid">
+  <div class="kpi"><div class="lbl">المتابعين</div><div class="val">3.3K</div><div class="delta">إجمالي الحساب</div></div>
+  <div class="kpi"><div class="lbl">متابعين جدد (٧ أيام)</div><div class="val">+1</div><div class="delta">صافي — ٢٨ يوم: +4</div></div>
+  <div class="kpi"><div class="lbl">مشاهدات (٢٨ يوم)</div><div class="val">10.8K</div><div class="delta"><span class="down">−9.9%</span> عن الـ٢٨ السابقة</div></div>
+  <div class="kpi"><div class="lbl">مشاهدين (٧ أيام)</div><div class="val">877</div><div class="delta"><span class="down">−45.5%</span> — جديد: 665</div></div>
+</div>
+
+<h2>آخر ٧ أيام</h2>
+<div class="grid">
+  <div class="kpi"><div class="lbl">مشاهدات الفيديو</div><div class="val">2.2K</div><div class="delta"><span class="up">+36 (1.6%)</span></div></div>
+  <div class="kpi"><div class="lbl">لايكات</div><div class="val">312</div><div class="delta"><span class="up">+88 (39.3%)</span></div></div>
+  <div class="kpi"><div class="lbl">كومنتات</div><div class="val">6</div><div class="delta"><span class="down">−2 (−25.0%)</span></div></div>
+  <div class="kpi"><div class="lbl">شير</div><div class="val">14</div><div class="delta"><span class="up">+12 (600%)</span></div></div>
+  <div class="kpi"><div class="lbl">زيارات البروفايل</div><div class="val">55</div><div class="delta"><span class="up">+22 (66.7%)</span></div></div>
+</div>
+<p class="note">النسب دي مقارنة بالـ٧ أيام اللي قبلها، زي ما الستوديو بيحسبها.</p>
+
+<h2>آخر ٢٨ يوم <span>(للمقارنة)</span></h2>
+<div class="grid">
+  <div class="kpi"><div class="lbl">مشاهدات</div><div class="val">10.8K</div><div class="delta"><span class="down">−9.9%</span></div></div>
+  <div class="kpi"><div class="lbl">لايكات</div><div class="val">1.4K</div><div class="delta"><span class="down">−12.8%</span></div></div>
+  <div class="kpi"><div class="lbl">كومنتات</div><div class="val">48</div><div class="delta"><span class="down">−31.4%</span></div></div>
+  <div class="kpi"><div class="lbl">شير</div><div class="val">35</div><div class="delta"><span class="down">−43.5%</span></div></div>
+  <div class="kpi"><div class="lbl">زيارات البروفايل</div><div class="val">204</div><div class="delta"><span class="up">+12.1%</span></div></div>
+</div>
+
+<h2>مصادر الزيارات <span>(٧ أيام)</span></h2>
+<div class="bars">
+  <div class="bar"><div class="row"><span>For You</span><span>58.9%</span></div><div class="track"><div class="fill" style="width:58.9%"></div></div></div>
+  <div class="bar"><div class="row"><span>البحث</span><span>33.7%</span></div><div class="track"><div class="fill" style="width:33.7%"></div></div></div>
+  <div class="bar"><div class="row"><span>البروفايل</span><span>6.8%</span></div><div class="track"><div class="fill" style="width:6.8%"></div></div></div>
+  <div class="bar"><div class="row"><span>Following</span><span>0.7%</span></div><div class="track"><div class="fill" style="width:0.7%"></div></div></div>
+</div>
+<p class="note">البحث لوحده ٣٣.٧% — ده أعلى من المعتاد، ومعناه إن جملة الكابشن الثابتة بتجيب زيارات فعلاً.</p>
+
+<h2>كل ڤيديو لوحده</h2>
+
+<div class="post best">
+  <div class="ph">
+    <div class="ttl"><em>الانشقاق</em> — العفاسي</div>
+    <div class="meta">٩ ديسمبر ٧:٠٠ ص · 0:14 · أفضل ڤيديو في المتوسط</div>
+  </div>
+  <div class="chips">
+    <div class="chip"><div class="k">مشاهدات</div><div class="v">133</div></div>
+    <div class="chip"><div class="k">لايكات</div><div class="v">45</div></div>
+    <div class="chip"><div class="k">كومنتات</div><div class="v">2</div></div>
+    <div class="chip"><div class="k">شير</div><div class="v">3</div></div>
+    <div class="chip"><div class="k">حفظ</div><div class="v">2</div></div>
+    <div class="chip"><div class="k">متوسط المشاهدة</div><div class="v">9.71<small>s</small></div></div>
+    <div class="chip"><div class="k">إكمال الفيديو</div><div class="v">8.6<small>%</small></div></div>
+    <div class="chip"><div class="k">متابعين جدد</div><div class="v">1</div></div>
+    <div class="chip"><div class="k">For You</div><div class="v">75.9<small>%</small></div></div>
+  </div>
+  <div class="watchbar"><div class="t"><div class="f" style="width:69%"></div></div><div class="cap">المشاهد بيتفرج على ٩.٧١ ثانية من ١٤ (٦٩% من طول الڤيديو)</div></div>
+</div>
+
+<div class="post">
+  <div class="ph">
+    <div class="ttl"><em>الكهف</em> — المنشاوي</div>
+    <div class="meta">٦ ديسمبر · 0:17 · أكثر مشاهدات</div>
+  </div>
+  <div class="chips">
+    <div class="chip"><div class="k">مشاهدات</div><div class="v">175</div></div>
+    <div class="chip"><div class="k">لايكات</div><div class="v">42</div></div>
+    <div class="chip"><div class="k">كومنتات</div><div class="v">4</div></div>
+    <div class="chip"><div class="k">شير</div><div class="v">1</div></div>
+    <div class="chip"><div class="k">حفظ</div><div class="v">1</div></div>
+    <div class="chip"><div class="k">متوسط المشاهدة</div><div class="v">3.38<small>s</small></div></div>
+    <div class="chip"><div class="k">إكمال الفيديو</div><div class="v">4.0<small>%</small></div></div>
+    <div class="chip"><div class="k">متابعين جدد</div><div class="v">5</div></div>
+    <div class="chip"><div class="k">For You</div><div class="v">75.1<small>%</small></div></div>
+  </div>
+  <div class="watchbar"><div class="t"><div class="f" style="width:20%"></div></div><div class="cap">٣.٣٨ ثانية من ١٧ (٢٠% من الطول) — أعلى متابعين جدد في ڤيديو واحد: +5</div></div>
+</div>
+
+<div class="post">
+  <div class="ph">
+    <div class="ttl"><em>مريم</em> — الشاطري</div>
+    <div class="meta">٨ ديسمبر ٥:٠٠ م · 0:19</div>
+  </div>
+  <div class="chips">
+    <div class="chip"><div class="k">مشاهدات</div><div class="v">144</div></div>
+    <div class="chip"><div class="k">لايكات</div><div class="v">41</div></div>
+    <div class="chip"><div class="k">كومنتات</div><div class="v">2</div></div>
+    <div class="chip"><div class="k">شير</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">حفظ</div><div class="v">1</div></div>
+    <div class="chip"><div class="k">متوسط المشاهدة</div><div class="v">3.48<small>s</small></div></div>
+    <div class="chip"><div class="k">إكمال الفيديو</div><div class="v">3.8<small>%</small></div></div>
+    <div class="chip"><div class="k">متابعين جدد</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">For You</div><div class="v">71.0<small>%</small></div></div>
+  </div>
+  <div class="watchbar"><div class="t"><div class="f" style="width:18%"></div></div><div class="cap">٣.٤٨ ثانية من ١٩ (١٨% من الطول)</div></div>
+</div>
+
+<div class="post">
+  <div class="ph">
+    <div class="ttl"><em>الحشر</em> — العفاسي</div>
+    <div class="meta">٩ ديسمبر ٩:٠٠ م · 0:39 · تجربة الطول الطويل</div>
+  </div>
+  <div class="chips">
+    <div class="chip"><div class="k">مشاهدات</div><div class="v">127</div></div>
+    <div class="chip"><div class="k">لايكات</div><div class="v">45</div></div>
+    <div class="chip"><div class="k">كومنتات</div><div class="v">8</div></div>
+    <div class="chip"><div class="k">شير</div><div class="v">1</div></div>
+    <div class="chip"><div class="k">حفظ</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">متوسط المشاهدة</div><div class="v">4.78<small>s</small></div></div>
+    <div class="chip"><div class="k">إكمال الفيديو</div><div class="v">2.4<small>%</small></div></div>
+    <div class="chip"><div class="k">متابعين جدد</div><div class="v">2</div></div>
+    <div class="chip"><div class="k">For You</div><div class="v">77.7<small>%</small></div></div>
+  </div>
+  <div class="watchbar"><div class="t"><div class="f" style="width:12%"></div></div><div class="cap">٤.٧٨ ثانية من ٣٩ (١٢% من الطول) — أقل إكمال، وده اللي قفل تجربة الـ٤٠ ثانية</div></div>
+</div>
+
+<div class="post">
+  <div class="ph">
+    <div class="ttl"><em>المرسلات</em> — العفاسي</div>
+    <div class="meta">٨ ديسمبر ٩:٠٠ م · 0:16</div>
+  </div>
+  <div class="chips">
+    <div class="chip"><div class="k">مشاهدات</div><div class="v">116</div></div>
+    <div class="chip"><div class="k">لايكات</div><div class="v">23</div></div>
+    <div class="chip"><div class="k">كومنتات</div><div class="v">2</div></div>
+    <div class="chip"><div class="k">شير</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">حفظ</div><div class="v">1</div></div>
+    <div class="chip"><div class="k">متوسط المشاهدة</div><div class="v">3.47<small>s</small></div></div>
+    <div class="chip"><div class="k">إكمال الفيديو</div><div class="v">5.2<small>%</small></div></div>
+    <div class="chip"><div class="k">متابعين جدد</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">For You</div><div class="v">91.3<small>%</small></div></div>
+  </div>
+  <div class="watchbar"><div class="t"><div class="f" style="width:22%"></div></div><div class="cap">٣.٤٧ ثانية من ١٦ (٢٢% من الطول)</div></div>
+</div>
+
+<div class="post">
+  <div class="ph">
+    <div class="ttl"><em>المؤمنون</em> — المنشاوي</div>
+    <div class="meta">١٠ ديسمبر ٧:٠٠ ص · 0:14</div>
+  </div>
+  <div class="chips">
+    <div class="chip"><div class="k">مشاهدات</div><div class="v">115</div></div>
+    <div class="chip"><div class="k">لايكات</div><div class="v">28</div></div>
+    <div class="chip"><div class="k">كومنتات</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">شير</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">حفظ</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">متوسط المشاهدة</div><div class="v">3.39<small>s</small></div></div>
+    <div class="chip"><div class="k">إكمال الفيديو</div><div class="v">6.9<small>%</small></div></div>
+    <div class="chip"><div class="k">متابعين جدد</div><div class="v">0</div></div>
+    <div class="chip"><div class="k">For You</div><div class="v">92.4<small>%</small></div></div>
+  </div>
+  <div class="watchbar"><div class="t"><div class="f" style="width:24%"></div></div><div class="cap">٣.٣٩ ثانية من ١٤ (٢٤% من الطول) — الڤيديو الأخير المنشور</div></div>
+</div>
+
+<div class="sched">
+  <b>متجدول:</b> النهاردة ١:٠٠ م — إبراهيم (العفاسي) · بكرة ٩:٠٠ ص — الزمر (الشريم)، ڤيديو الجمعة الأسبوعي.
+  الأرقام بتظهر بعد النشر، مش بنحطها صفر.
+</div>
+
+<h2>أفضل ڤيديو في كل حاجة</h2>
+<div class="best3">
+  <div class="medal"><div class="k">أعلى متوسط مشاهدة</div><div class="n">الانشقاق</div><div class="s">9.71 ثانية · 8.6% إكمال</div></div>
+  <div class="medal"><div class="k">أكثر مشاهدات</div><div class="n">الكهف</div><div class="s">175 مشاهدة · +5 متابعين</div></div>
+  <div class="medal"><div class="k">أكثر كومنتات</div><div class="n">الحشر</div><div class="s">8 كومنتات · 45 لايك</div></div>
+</div>
+
+<h2>اللي الأرقام بتقوله</h2>
+<div class="read">
+  <ul>
+    <li><b>الطول هو الفرق:</b> الڤيديوهين ١٤ ثانية (الانشقاق، المؤمنون) عندهم أعلى إكمال (8.6% و6.9%)، والـ٣٩ ثانية (الحشر) أقلهم (2.4%). متوسط المشاهدة في الانشقاق 9.71 ثانية يعني ٦٩% من الڤيديو — أعلى رقم على الصفحة.</li>
+    <li><b>البحث شغال:</b> 33.7% من الزيارات جاية من البحث، وده بسبب جملة الكابشن الثابتة «آية تريح قلبك | سورة …». أي تغيير فيها لازم يتحسب.</li>
+    <li><b>الكومنتات أضعف مقياس:</b> 6 كومنتات في ٧ أيام على الحساب كله. الحشر لوحده جاب 8، يعني الآية الطويلة اللي فيها سؤال للمشاهد بتحرك الناس أكتر من القصيرة.</li>
+    <li><b>المشاهدات بتزيد والوصول بيقل:</b> المشاهدات +1.6% بس عدد المشاهدين نزل 45.5% — يعني نفس الناس بترجع، ومحتاجين جمهور جديد من For You.</li>
+    <li><b>الحفظ ضعيف:</b> صفر أو ١ أو ٢ لكل ڤيديو. ده اللي بيفرق في الوصول على المدى الطويل.</li>
+  </ul>
+</div>
+
+<h2>سجل القرارات</h2>
+<ul class="log">
+  <li><b>١٠ ديسمبر</b>الكابشن رجع فيه سطر «التلاوة: Quran.com — Quran Foundation»، وملف الصوت بيتمسح بعد كل ريندر، حسب شروط الترخيص.</li>
+  <li><b>١٠ ديسمبر</b>شيلنا «اكتب آمين» من الكابشن لأنه بيتقري كطلب تفاعل مصطنع، والتيك توك بيقلل وصوله. اتطبق من بناء ٦:٠٠ م.</li>
+  <li><b>١٠ ديسمبر</b>٣ سلاسل بهوية وقالب ثابت: «وردك اليومي» ٧:٠٠ ص، «آيات الطمأنينة» ١:٠٠ م، «آية تلامس قلبك» ٩:٠٠ م. اسم السلسلة على الشاشة والتاجز، وجملة البحث تفضل أول الكابشن.</li>
+  <li><b>١٠ ديسمبر</b>آخر فريم بيوعد بموعد السلوت نفسه، مش «كل يوم ٩ بالليل» على كل ڤيديو.</li>
+  <li><b>٩ ديسمبر</b>٣ مواعيد نشر في اليوم (٧:٠٠ ص، ١:٠٠ م، ٩:٠٠ م) كتجربة أسبوع، والمراجعة بعد الأسبوع.</li>
+  <li><b>٩ ديسمبر</b>الطول الافتراضي ١٢–١٥ ثانية بدل ٢٠–٤٠، بعد ما الأرقام وضحت إن القصير بيتفرج لآخره.</li>
+  <li><b>٩ ديسمبر</b>اسم الصفحة «BR✌️ Yazeed | 2nd Bac» ثابت ومش بيتغير.</li>
+</ul>
+
+<footer>
+  المصدر: TikTok Studio — Analytics (Overview / Content / Viewers / Followers) على حساب @a.m_4.4، اتقرأ يوم الخميس ١٠ ديسمبر ٢٠٢٦ الساعة ١١:٥٠ صباحاً بتوقيت القاهرة.<br>
+  دي صورة لحظية من الأرقام، مش أرقام لايف. الصفحة بتتحدث كل يوم ١١:٠٠ مساءً بعد آخر قراءة.<br>
+  أي مقياس مش ظاهر في الستوديو بنكتبه «غير متاح»، ومفيش رقم هنا محسوب أو مقدّر.
+</footer>
+
+</div>
+</body>
+</html>
